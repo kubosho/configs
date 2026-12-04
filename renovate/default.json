@@ -78,7 +78,7 @@
 		},
 		{
 			"fileMatch": ["(^|/)apm\\.ya?ml$"],
-			"matchStrings": ["- (?<depName>[^/\\s]+/[^/\\s#]+)/[^#\\s]+#(?<currentDigest>[a-f0-9]{40})"],
+			"matchStrings": ["- (?<depName>[^/\\s]+/[^/\\s#]+)/[^#\\s]+#(?<currentDigest>[a-f0-9]{40})[ \\t]*(?:\\r?\\n|$)"],
 			"datasourceTemplate": "git-refs",
 			"packageNameTemplate": "https://github.com/{{depName}}",
 			"currentValueTemplate": "main"
@@ -96,6 +96,10 @@
 			"groupName": "apm"
 		}
 	],
+
+	"apm": {
+		"pinDigests": true
+	},
 
 	"npm": {
 		"enabled": true,
