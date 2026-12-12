@@ -356,6 +356,9 @@ exports[`ESLint configuration > should match the ESLint configuration snapshot f
   "@stylistic/lines-around-comment": [
     0,
   ],
+  "@stylistic/list-style": [
+    0,
+  ],
   "@stylistic/max-len": [
     0,
   ],
@@ -2102,6 +2105,9 @@ exports[`ESLint configuration > should match the ESLint configuration snapshot f
   "@stylistic/lines-around-comment": [
     0,
   ],
+  "@stylistic/list-style": [
+    0,
+  ],
   "@stylistic/max-len": [
     0,
   ],
@@ -3780,6 +3786,9 @@ exports[`ESLint configuration > should match the ESLint configuration snapshot f
     0,
   ],
   "@stylistic/lines-around-comment": [
+    0,
+  ],
+  "@stylistic/list-style": [
     0,
   ],
   "@stylistic/max-len": [
