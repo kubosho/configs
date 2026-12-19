@@ -1,3 +1,15 @@
+## [6.7.1](https://github.com/kubosho/configs/compare/v6.7.0...v6.7.1) (2026-12-19)
+
+### 📚 Some changes
+
+* **deps:** update dependency globals to v17.15.0 ([c929b7d](https://github.com/kubosho/configs/commit/c929b7dfddc0da718bb280e2e205d04fa398b69f))
+
+## [6.7.0](https://github.com/kubosho/configs/compare/v6.6.4...v6.7.0) (2026-12-12)
+
+### ✨ Features
+
+* **renovate:** configure APM digest pinning ([8b57629](https://github.com/kubosho/configs/commit/8b57629c008dbbb11c10714a6ce1986b9dcd686d))
+
 ## [6.6.4](https://github.com/kubosho/configs/compare/v6.6.3...v6.6.4) (2026-11-27)
 
 ### 📚 Some changes
