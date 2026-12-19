@@ -1,3 +1,12 @@
+## [6.7.2](https://github.com/kubosho/configs/compare/v6.7.1...v6.7.2) (2026-12-19)
+
+* reflect new typescript-eslint rules in snapshots ([32fbf66](https://github.com/kubosho/configs/commit/32fbf669d6c0514815e76f6b5ff1f77cf12c0e0d))
+* update snapshots for eslint-config-prettier 10.2.0 ([1d447d7](https://github.com/kubosho/configs/commit/1d447d766107d1d849c5075d8e488a22e5f67288))
+
+### 🐛 Bug Fixes
+
+* sync the lockfile with semantic-release dependencies ([93b29a9](https://github.com/kubosho/configs/commit/93b29a94a1649847ec5a8728e3b3888546e6e596))
+
 ## [6.7.1](https://github.com/kubosho/configs/compare/v6.7.0...v6.7.1) (2026-12-19)
 
 ### 📚 Some changes
