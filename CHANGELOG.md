@@ -1,3 +1,9 @@
+## [6.7.3](https://github.com/kubosho/configs/compare/v6.7.2...v6.7.3) (2026-12-19)
+
+### 📚 Some changes
+
+* **deps:** update actions/setup-node action to v7.2.0 ([8bd2a54](https://github.com/kubosho/configs/commit/8bd2a5442196884e56e79d93c7a583a9c2a8f32f))
+
 ## [6.7.2](https://github.com/kubosho/configs/compare/v6.7.1...v6.7.2) (2026-12-19)
 
 * reflect new typescript-eslint rules in snapshots ([32fbf66](https://github.com/kubosho/configs/commit/32fbf669d6c0514815e76f6b5ff1f77cf12c0e0d))
