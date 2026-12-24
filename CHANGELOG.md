@@ -1,3 +1,10 @@
+## [6.7.5](https://github.com/kubosho/configs/compare/v6.7.4...v6.7.5) (2026-12-24)
+
+### 📚 Some changes
+
+* **deps:** update dependency globals to v17.15.1 ([#782](https://github.com/kubosho/configs/issues/782)) ([d3e0f87](https://github.com/kubosho/configs/commit/d3e0f878e1723c83538a6c51c00c1468224a7f00))
+* **deps:** update dependency globals to v17.15.1 ([808bdbd](https://github.com/kubosho/configs/commit/808bdbdff38e078e4930ef09e572ba65f4ca8779))
+
 ## [6.7.4](https://github.com/kubosho/configs/compare/v6.7.3...v6.7.4) (2026-12-24)
 
 ### 📚 Some changes
