@@ -1,3 +1,9 @@
+## [6.7.4](https://github.com/kubosho/configs/compare/v6.7.3...v6.7.4) (2026-12-24)
+
+### 📚 Some changes
+
+* **deps:** update actions/create-github-app-token action to v3.5.0 ([0e62fd7](https://github.com/kubosho/configs/commit/0e62fd79bb3883120c5bff1a03172c72821aee68))
+
 ## [6.7.3](https://github.com/kubosho/configs/compare/v6.7.2...v6.7.3) (2026-12-19)
 
 ### 📚 Some changes
