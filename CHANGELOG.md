@@ -1,3 +1,9 @@
+## [6.7.6](https://github.com/kubosho/configs/compare/v6.7.5...v6.7.6) (2026-12-28)
+
+### 🐛 Bug Fixes
+
+* **renovate:** apply commit scope rules to every package manager ([56a5e0a](https://github.com/kubosho/configs/commit/56a5e0a27d1e7f3b8078f70816ebc3a90de0201d))
+
 ## [6.7.5](https://github.com/kubosho/configs/compare/v6.7.4...v6.7.5) (2026-12-24)
 
 ### 📚 Some changes
