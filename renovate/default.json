@@ -94,30 +94,24 @@
 		{
 			"matchFileNames": ["apm.{yml,yaml}", "**/apm.{yml,yaml}"],
 			"groupName": "apm"
+		},
+		{
+			"matchDepTypes": ["dependencies"],
+			"semanticCommitScope": "deps",
+			"semanticCommitType": "chore"
+		},
+		{
+			"matchDepTypes": ["devDependencies"],
+			"semanticCommitScope": "deps-dev",
+			"semanticCommitType": "chore"
+		},
+		{
+			"matchDepTypes": ["engines"],
+			"rangeStrategy": "auto"
 		}
 	],
 
 	"apm": {
 		"pinDigests": true
-	},
-
-	"npm": {
-		"enabled": true,
-		"packageRules": [
-			{
-				"matchDepTypes": ["dependencies"],
-				"semanticCommitScope": "deps",
-				"semanticCommitType": "chore"
-			},
-			{
-				"matchDepTypes": ["devDependencies"],
-				"semanticCommitScope": "deps-dev",
-				"semanticCommitType": "chore"
-			},
-			{
-				"matchDepTypes": ["engines"],
-				"rangeStrategy": "auto"
-			}
-		]
 	}
 }
